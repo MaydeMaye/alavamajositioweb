@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contacto</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- AOS (animaciones al hacer scroll) -->
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS general compartido -->
+    <link rel="stylesheet" href="css/general.css">
+
+    <!-- CSS específico de MARES -->
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo" height="60">
+            </a>
+            <h1>TRANSFORMANDO RESIDUOS EN ESPACIOS DE VIDA PARA UN FUTURO SOSTENIBLE</h1>
+        </div>
+
+        <!-- Botón hamburguesa -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- NAV -->
+        <nav class="nav">
+            <ul id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mares.html">MARES</a></li>
+                <li><a href="microcapsula.html">Microcápsula</a></li>
+                <li class="submenu">
+                    <a href="#">ESVI ▾</a>
+                    <ul>
+                        <li><a href="esvi-intro.html">Introducción</a></li>
+                        <li><a href="esvi-galeria.html">Galería</a></li>
+                    </ul>
+                </li>
+                <li><a href="cuentos.html">Cuentos</a></li>
+                <li><a href="poemas.html">Poemas</a></li>
+                <li><a href="articulos.html">Artículos</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactanos.html" class="active">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- INTRO -->
+    <main>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="fade-up">📍 Nuestra Ubicación</h2>
+
+                <!-- Imagen fachada colegio -->
+                <div class="contact-img fade-up">
+                    <img src="img/fachada.jpeg" alt="Fachada Colegio Modelo">
+                </div>
+
+                <!-- Google Maps -->
+                <div class="map fade-up">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.964704457564!2d-79.02669412523049!3d-8.105076291923904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ad3d88a92438bf%3A0xb56880041b0bf231!2sInstituci%C3%B3n%20Educativa%20Modelo!5e0!3m2!1ses-419!2spe!4v1756697056068!5m2!1ses-419!2spe"
+                        width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER (igual que en tu plantilla) -->
+    <footer class="footer" data-aos="fade-up">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="img/logo.png" alt="Logo Institución" class="footer-logo">
+                <p class="footer-text">"Cuidemos el medio ambiente, porque es nuestro hogar común".</p>
+            </div>
+            <div class="footer-col">
+                <h4>Proyecto</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="microcapsula.html">Microcápsula</a></li>
+                    <li><a href="mares.html">MARES</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="cuentos.html">Cuentos</a></li>
+                    <li><a href="contactanos.html" class="active">Contáctanos</a></li>
+                    <li><a href="juegos.html">Juego</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-info">Creado en 2025 - Proyecto de las alumnas 4to B <br> Modelo Secundaria</p>
+            <p>&copy; 2025 Proyecto Modelista. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts: AOS y JS propio (defer para asegurar DOM) -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 700, once: true });
+    </script>
+
+    <script src="js/contacto.js" defer></script>
+    <script src="js/general.js" defer></script>
+</body>
+
+</html>

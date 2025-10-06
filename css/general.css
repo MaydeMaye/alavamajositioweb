@@ -1,0 +1,211 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* HEADER */
+.header {
+  background: #004080; /* Azul */
+  color: white;
+  padding: 20px;
+  position: relative;
+}
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.header img {
+  height: 90px;
+}
+.header h1 {
+  font-size: 30px;
+  text-align: center;
+ 
+}
+
+/* NAV */
+.nav {
+  background: #00bfff; /* Celeste */
+}
+.nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+}
+.nav ul li {
+  position: relative;
+}
+.nav ul li a {
+  display: block;
+  padding: 20px;
+  text-decoration: none;
+  color: white;
+  transition: background 0.3s;
+}
+.nav ul li a:hover,
+.nav ul li a.active {
+  background: #0073e6;
+}
+
+/* Submenú */
+.submenu ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #00bfff;
+  list-style: none;
+}
+.submenu:hover ul {
+  display: block;
+}
+.submenu ul li a {
+  padding: 10px 15px;
+}
+
+/* FOOTER */
+.footer {
+  background: #004080;
+  color: white;
+  padding: 20px 0;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+.footer-col {
+  flex: 1;
+  margin: 15px;
+  min-width: 220px;
+}
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  border-bottom: 2px solid #00bfff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.footer-logo {
+  width: 120px;   /* 🔹 Tamaño fijo del logo */
+  margin-bottom: 10px;
+}
+.footer-text {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+.footer-col ul li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+.footer-col ul li a:hover {
+  color: #00bfff;
+}
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+.social-links a img {
+  width: 28px;
+  transition: transform 0.3s;
+}
+.social-links a img:hover {
+  transform: scale(1.2);
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #0066cc;
+  padding-top: 10px;
+}
+
+/* 🔹 BOTÓN HAMBURGUESA */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 15px;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+.menu-toggle span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 3px;
+  transition: 0.4s;
+}
+
+/* Estado animado (X) */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* 🔹 RESPONSIVE */
+@media (max-width: 768px) {
+  /* Logo y título más compactos */
+  .header .logo {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  .header h1 {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  /* Menú hamburguesa visible */
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Menú oculto por defecto */
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #00bfff;
+    text-align: center;
+  }
+  .nav ul.show {
+    display: flex;
+  }
+
+  /* Estilo enlaces verticales */
+  .nav ul li a {
+    padding: 15px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+  }
+
+  /* Submenús en móvil */
+  .submenu ul {
+    position: static;
+  }
+}

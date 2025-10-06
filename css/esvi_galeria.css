@@ -1,0 +1,87 @@
+/* GALERÍA ESVI */
+.galeria-esvi {
+  max-width: 1100px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.galeria-esvi h2 {
+  font-size: 28px;
+  color: #2b7a0b;
+  margin-bottom: 10px;
+}
+
+.galeria-esvi p {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: #444;
+}
+
+.grid-esvi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.grid-esvi img {
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.grid-esvi img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* MODAL */
+.modal-esvi {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transition: opacity 0.3s ease;
+}
+
+.modal-esvi.open {
+  display: flex;
+}
+
+.modal-img-esvi {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 12px;
+  animation: fadeIn 0.4s ease;
+}
+
+.close-esvi {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-esvi:hover {
+  color: #f00;
+}
+
+#captionEsvi {
+  text-align: center;
+  color: #ddd;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95);}
+  to { opacity: 1; transform: scale(1);}
+}

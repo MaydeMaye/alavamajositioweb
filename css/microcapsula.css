@@ -1,0 +1,213 @@
+:root{
+  --blue: #004080;
+  --light-blue: #e6f2ff;
+  --accent: #00bfff;
+  --card-bg: #ffffff;
+  --text: #222;
+}
+
+/* tipografía */
+body { font-family: 'Poppins', sans-serif; color:var(--text); }
+
+/* INTRO */
+.intro-micro{
+  max-width: 920px; margin: 36px auto; padding: 32px; background: linear-gradient(180deg,#fff,#f7fbff);
+  border-radius:12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); text-align:center;
+}
+.intro-micro h2{ color:var(--blue); margin-bottom:10px; font-size:26px; }
+.intro-micro p{ font-size:16.5px; line-height:1.6; color:#333; }
+
+.caminito h2 {
+  color: var(--blue);
+  margin-bottom: 10px;
+  font-size: 26px;
+  text-align: center;
+}
+
+.caminito p {
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: #333;
+  text-align: center;
+}
+/* TIMELINE - contenedor centrado y estrecho */
+.timeline{
+  position: relative;
+  max-width: 760px; /* controla el ancho general del caminito */
+  margin: 28px auto 60px;
+  padding: 20px 0;
+}
+
+/* línea central */
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:0;
+  transform:translateX(-50%);
+  width:4px;
+  height:100%;
+  background:var(--blue);
+  border-radius:2px;
+}
+
+/* cada item */
+.timeline-item{
+  position: relative;
+  width:100%;
+  margin: 22px 0;
+  min-height: 70px;
+}
+
+/* icono centrado, tamaño fijo (no estirado) */
+.timeline-icon{
+  position: absolute;
+  left:50%;
+  top: 6px;
+  transform: translateX(-50%);
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:var(--blue);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* caja de contenido: ancho fijo relativo para que no se estire */
+.timeline-content{
+  width: calc(50% - 80px); /* controla distancia desde la línea central */
+  padding: 16px;
+  border-radius:10px;
+  background:var(--light-blue);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+/* alternar posición: items impares a la izquierda, pares a la derecha */
+.timeline-item:nth-child(odd) .timeline-content{
+  float: left;
+  margin-right: calc(50% + 20px);
+  text-align: left;
+}
+.timeline-item:nth-child(even) .timeline-content{
+  float: right;
+  margin-left: calc(50% + 20px);
+  text-align: left;
+}
+
+/* títulos y párrafos */
+.timeline-content h3{ margin:0 0 8px 0; color:var(--blue); font-size:18px; }
+.timeline-content p{ margin:0 0 12px 0; color:#333; font-size:15px; }
+
+/* botón centrado dentro de la caja de contenido */
+.timeline-content .btn-micro{
+  display:inline-block;
+  margin: 8px auto 0;
+  padding:8px 14px;
+  background:var(--blue);
+  color:#fff;
+  border-radius:8px;
+  border: none;
+  cursor:pointer;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+.timeline-content .btn-micro:hover{ background:var(--accent); }
+
+/* LIMPIAR floats para que el timeline tenga la altura correcta */
+.timeline-item::after{ content:""; display:block; clear:both; }
+
+/* RESPONSIVE: en pantallas chicas, apilar contenidos */
+@media (max-width: 768px){
+  .timeline::before{ left:20px; transform:none; } /* linea a la izquierda */
+  .timeline-icon{ left:20px; transform:none; top:6px; }
+  .timeline-content{ width: calc(100% - 80px); margin: 0 0 12px 60px; float:none; }
+}
+
+/* QUIZ - boton principal centrado */
+.quiz-section{ text-align:center; margin: 30px 0 50px; }
+.open-quiz{ padding:12px 18px; background:var(--blue); color:#fff; border:none; border-radius:10px; cursor:pointer; box-shadow:0 8px 18px rgba(0,0,0,0.12); }
+.open-quiz:hover{ background:var(--accent); }
+
+/* MODAL del QUIZ */
+.quiz-modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  background: rgba(0,0,0,0.72);
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.quiz-modal.open{ display:flex; }
+
+/* contenido del modal: scroll interno */
+.quiz-content{
+  background:var(--card-bg);
+  width: min(820px, 96%);
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius:12px;
+  padding:22px;
+  position:relative;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.28);
+}
+
+/* botón X visible */
+.close-quiz{
+  position:absolute;
+  right:12px;
+  top:12px;
+  background:transparent;
+  border:none;
+  font-size:28px;
+  cursor:pointer;
+  color:var(--blue);
+}
+
+/* estilos de cada pregunta */
+.question{
+  border-radius:10px;
+  padding:12px 14px;
+  margin-bottom:12px;
+  background: linear-gradient(180deg,#f7fbff,#ffffff);
+  border-left: 4px solid var(--accent);
+}
+.question p{ margin:0 0 8px; font-weight:600; color:#004060; }
+.question label{ display:block; margin:6px 0; cursor:pointer; color:#222; }
+
+/* acciones del formulario */
+.form-actions{ text-align:center; margin-top:14px; }
+.btn-submit{
+  background:var(--blue);
+  color:#fff;
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.btn-submit:hover{ background:var(--accent); }
+
+/* resultado y acciones */
+.resultado{ margin-top:12px; font-size:16px; color:#004080; text-align:center; }
+.quiz-actions{ display:flex; gap:12px; justify-content:center; margin-top:12px; }
+.btn-action{ background:#fff; border:2px solid var(--blue); color:var(--blue); padding:8px 14px; border-radius:8px; cursor:pointer; }
+.btn-action:hover{ background:var(--blue); color:#fff; }
+
+/* VIDEO MODAL */
+.video-modal{ display:none; position:fixed; inset:0; z-index:100000; background:rgba(0,0,0,0.8); align-items:center; justify-content:center; padding:18px; }
+.video-modal.open{ display:flex; }
+.video-content{ width: min(900px, 96%); max-height: 90vh; background:#000; border-radius:10px; position:relative; padding:10px; box-shadow:0 18px 48px rgba(0,0,0,0.5); }
+.video-content video{ width:100%; height:auto; display:block; border-radius:8px; }
+.close-video{ position:absolute; right:12px; top:8px; background:transparent; border:none; color:#fff; font-size:28px; cursor:pointer; }
+
+/* Mejor visibilidad en mobile */
+@media (max-width:480px){
+  .timeline-content{ width: calc(100% - 90px); margin-left:60px; margin-right:0; }
+  .timeline::before{ left:28px; }
+  .timeline-icon{ left:28px; transform:none; }
+}

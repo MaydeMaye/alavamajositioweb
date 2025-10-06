@@ -1,0 +1,23 @@
+/* INTRODUCCIÓN ESVI */
+.intro-esvi {
+  max-width: 920px;
+  margin: 40px auto;
+  padding: 36px;
+  background: linear-gradient(180deg, #f0fff4, #ffffff);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.intro-esvi h2 {
+  color: #006633; /* verde ecológico */
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.intro-esvi p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 12px;
+}

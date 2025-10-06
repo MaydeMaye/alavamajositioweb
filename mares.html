@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MARES</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS (animaciones al hacer scroll) -->
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS general compartido -->
+  <link rel="stylesheet" href="css/general.css">
+
+  <!-- CSS específico de MARES -->
+  <link rel="stylesheet" href="css/mares.css">
+</head>
+
+<body>
+
+  <!-- HEADER (igual a las demás páginas; pon aquí tu logo y nav) -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html"><img src="img/logo.png" alt="Logo" height="60"></a>
+      <h1>TRANSFORMANDO RESIDUOS EN ESPACIOS DE VIDA PARA UN FUTURO SOSTENIBLE</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="mares.html" class="active">MARES</a></li>
+        <li><a href="microcapsula.html">Microcápsula</a></li>
+        <li class="submenu">
+          <a href="#">ESVI ▾</a>
+          <ul>
+            <li><a href="esvi-intro.html">Introducción</a></li>
+            <li><a href="esvi-galeria.html">Galería</a></li>
+          </ul>
+        </li>
+        <li><a href="cuentos.html">Cuentos</a></li>
+        <li><a href="poemas.html">Poemas</a></li>
+        <li><a href="articulos.html">Artículos</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contactanos.html" >Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INTRO -->
+  <main>
+    <section class="mares-intro" data-aos="fade-up">
+      <h2>🌍 Proyecto Modelista</h2>
+      <p>
+        Imagina un colegio donde cada residuo se convierte en una oportunidad y cada espacio se transforma en vida. Ese
+        es el espíritu de MARES-ESVI, un proyecto que combina el Manejo de Residuos Sólidos con la creación de Espacios
+        de Vida, invitando a todos a ser parte de un cambio real.
+
+        Aquí no solo hablamos de reciclar, sino de aprender a mirar la naturaleza como nuestra aliada y el aula como un
+        lugar para sembrar futuro. Con MARES-ESVI, estudiantes y docentes descubren que la sostenibilidad no es una meta
+        lejana, sino un camino que empieza hoy, en cada acción, en cada decisión. 🌍✨🌱
+      </p>
+    </section>
+
+    <!-- BANNER -->
+    <section class="mares-banner" data-aos="zoom-in">
+      <img src="img/mares1.jpeg" alt="Proyecto MARES banner">
+    </section>
+
+    <!-- ÁREAS (grid de 12 imágenes) -->
+    <section class="mares-areas" data-aos="fade-up">
+      <h3>📌 Áreas del proyecto MARES</h3>
+      <p>Explora cada imagen (haz click para ampliar)</p>
+
+      <div class="grid-mares">
+        <!-- Reemplaza src por tus imágenes reales -->
+        <img src="img/mares1.1.jpeg" alt="Mares 1" class="mares-img" loading="lazy">
+        <img src="img/mares2.jpeg" alt="Mares 2" class="mares-img" loading="lazy">
+        <img src="img/mares3.jpeg" alt="Mares 3" class="mares-img" loading="lazy">
+        <img src="img/mares4.jpeg" alt="Mares 4" class="mares-img" loading="lazy">
+        <img src="img/mares5.jpeg" alt="Mares 5" class="mares-img" loading="lazy">
+        <img src="img/mares6.jpeg" alt="Mares 6" class="mares-img" loading="lazy">
+        <img src="img/mares7.jpeg" alt="Mares 7" class="mares-img" loading="lazy">
+        <img src="img/mares8.jpeg" alt="Mares 8" class="mares-img" loading="lazy">
+        <img src="img/mares9.jpeg" alt="Mares 9" class="mares-img" loading="lazy">
+        <img src="img/mares10.jpeg" alt="Mares 10" class="mares-img" loading="lazy">
+        <img src="img/mares11.jpeg" alt="Mares 11" class="mares-img" loading="lazy">
+        <img src="img/mares12.jpeg" alt="Mares 12" class="mares-img" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL (ampliar imagen) -->
+  <div id="imgModal" class="modal" aria-hidden="true" role="dialog" aria-label="Visor de imagenes">
+    <button class="close" aria-label="Cerrar">&times;</button>
+    <img class="modal-content" id="modalImg" alt="Imagen ampliada">
+  </div>
+
+  <!-- FOOTER (igual que en tu plantilla) -->
+  <footer class="footer" data-aos="fade-up">
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="img/logo.png" alt="Logo Institución" class="footer-logo">
+        <p class="footer-text">"Cuidemos el medio ambiente, porque es nuestro hogar común".</p>
+      </div>
+      <div class="footer-col">
+        <h4>Proyecto</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="microcapsula.html">Microcápsula</a></li>
+          <li><a href="mares.html" class="active">MARES</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="cuentos.html">Cuentos</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+          <li><a href="juegos.html">Juego</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <div class="social-links">
+          <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+          <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-info">Creado en 2025 - Proyecto de las alumnas 4to B <br> Modelo Secundaria</p>
+      <p>&copy; 2025 Proyecto Modelista. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: AOS y JS propio (defer para asegurar DOM) -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, once: true });
+  </script>
+
+  <script src="js/modalmares.js" defer></script>
+  <script src="js/general.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Esvi - Galeria</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- AOS (animaciones al hacer scroll) -->
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS general compartido -->
+    <link rel="stylesheet" href="css/general.css">
+
+    <!-- CSS específico de MARES -->
+    <link rel="stylesheet" href="css/esvi_galeria.css">
+</head>
+
+<body>
+
+    <!-- HEADER (igual a las demás páginas; pon aquí tu logo y nav) -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"><img src="img/logo.png" alt="Logo" height="60"></a>
+            <h1>TRANSFORMANDO RESIDUOS EN ESPACIOS DE VIDA PARA UN FUTURO SOSTENIBLE</h1>
+        </div>
+
+        <!-- Botón hamburguesa -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- NAV -->
+        <nav class="nav">
+            <ul id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mares.html">MARES</a></li>
+                <li><a href="microcapsula.html">Microcápsula</a></li>
+                <li class="submenu">
+                    <a href="#">ESVI ▾</a>
+                    <ul>
+                        <li><a href="esvi-intro.html">Introducción</a></li>
+                        <li><a href="esvi-galeria.html" class="active">Galería</a></li>
+                    </ul>
+                </li>
+                <li><a href="cuentos.html">Cuentos</a></li>
+                <li><a href="poemas.html">Poemas</a></li>
+                <li><a href="articulos.html">Artículos</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactanos.html">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INTRO -->
+    <main>
+        <section class="galeria-esvi" data-aos="fade-up">
+            <h2>🌿 Galería ESVI</h2>
+            <p>Explora cada imagen</p>
+
+            <div class="grid-esvi">
+                <img src="img/esvi1.jpeg" class="esvi-img" data-large="img/esvi1.jpeg">
+                <img src="img/esvi2.jpeg" class="esvi-img" data-large="img/esvi2.jpeg">
+                <img src="img/esvi3.jpeg" class="esvi-img" data-large="img/esvi3.jpeg">
+                <img src="img/esvi4.jpeg" class="esvi-img" data-large="img/esvi4.jpeg">
+                <img src="img/esvi5.jpeg" class="esvi-img" data-large="img/esvi5.jpeg">
+                <img src="img/esvi6.jpeg" class="esvi-img" data-large="img/esvi6.jpeg">
+                <img src="img/esvi7.jpeg" class="esvi-img" data-large="img/esvi7.jpeg">
+                <img src="img/esvi8.jpeg" class="esvi-img" data-large="img/esvi8.jpeg">
+                <img src="img/esvi9.jpeg" class="esvi-img" data-large="img/esvi9.jpeg">
+                <img src="img/esvi10.jpeg" class="esvi-img" data-large="img/esvi10.jpeg">
+                <img src="img/esvi11.jpeg" class="esvi-img" data-large="img/esvi11.jpeg">
+                <img src="img/esvi12.jpeg" class="esvi-img" data-large="img/esvi12.jpeg">
+                <img src="img/esvi13.jpeg" class="esvi-img" data-large="img/esvi13.jpeg">
+                <img src="img/esvi14.jpeg" class="esvi-img" data-large="img/esvi14.jpeg">
+                <img src="img/esvi15.jpeg" class="esvi-img" data-large="img/esvi15.jpeg">
+                <img src="img/esvi16.jpeg" class="esvi-img" data-large="img/esvi16.jpeg">
+                <img src="img/esvi17.jpeg" class="esvi-img" data-large="img/esvi17.jpeg">
+                <img src="img/esvi18.jpeg" class="esvi-img" data-large="img/esvi18.jpeg">
+                <img src="img/esvi19.jpeg" class="esvi-img" data-large="img/esvi19.jpeg">
+            </div>
+        </section>
+
+        <!-- MODAL -->
+        <div id="esviModal" class="modal-esvi" aria-hidden="true">
+            <span class="close-esvi">&times;</span>
+            <img class="modal-img-esvi" id="esviModalImg" alt="">
+            <div id="captionEsvi"></div>
+        </div>
+
+
+    </main>
+    <!-- FOOTER (igual que en tu plantilla) -->
+    <footer class="footer" data-aos="fade-up">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="img/logo.png" alt="Logo Institución" class="footer-logo">
+                <p class="footer-text">"Cuidemos el medio ambiente, porque es nuestro hogar común".</p>
+            </div>
+            <div class="footer-col">
+                <h4>Proyecto</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="microcapsula.html">Microcápsula</a></li>
+                    <li><a href="mares.html" class="active">MARES</a></li>
+                    <li><a href="cuentos.html">Cuentos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contactanos.html">Contáctanos</a></li>
+                    <li><a href="juegos.html">Juego</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-info">Creado en 2025 - Proyecto de las alumnas 4to B <br> Modelo Secundaria</p>
+            <p>&copy; 2025 Proyecto Modelista. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts: AOS y JS propio (defer para asegurar DOM) -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 700, once: true });
+    </script>
+
+    <script src="js/esvi_galeria_modal.js" defer></script>
+    <script src="js/general.js" defer></script>
+</body>
+
+</html>

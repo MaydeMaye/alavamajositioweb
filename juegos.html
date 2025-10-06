@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos</title>
+
+    <!-- AOS (Animate on Scroll) CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Nuestro CSS -->
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/juegos.css">
+</head>
+
+<body>
+
+    <!-- HEADER (igual a las demás páginas; pon aquí tu logo y nav) -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"><img src="img/logo.png" alt="Logo" height="60"></a>
+            <h1>TRANSFORMANDO RESIDUOS EN ESPACIOS DE VIDA PARA UN FUTURO SOSTENIBLE</h1>
+        </div>
+
+        <!-- Botón hamburguesa -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- NAV -->
+        <nav class="nav">
+            <ul id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mares.html">MARES</a></li>
+                <li><a href="microcapsula.html">Microcápsula</a></li>
+                <li class="submenu">
+                    <a href="#">ESVI ▾</a>
+                    <ul>
+                        <li><a href="esvi-intro.html">Introducción</a></li>
+                        <li><a href="esvi-galeria.html">Galería</a></li>
+                    </ul>
+                </li>
+                <li><a href="cuentos.html">Cuentos</a></li>
+                <li><a href="poemas.html">Poemas</a></li>
+                <li><a href="articulos.html">Artículos</a></li>
+                <li><a href="juegos.html" class="active">Juegos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactanos.html" >Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== MENÚ JUEGOS ==================== -->
+        <section id="juegos" class="juegos">
+            <h2>🎮 Juego: Clasifica los Residuos</h2>
+            <p>Arrastra cada residuo al basurero correcto antes de que se acabe el tiempo ⏳.
+                ¡Demuestra que eres un héroe del reciclaje!</p>
+
+            <!-- Info del juego -->
+            <div class="game-info">
+                <p>⏳ Tiempo: <span id="time">45</span> s</p>
+                <p>⭐ Puntaje: <span id="score">0</span></p>
+                <p>🧩 Restantes: <span id="left">0</span></p>
+            </div>
+
+            <!-- Pantalla inicial -->
+            <div class="start-overlay" id="startOverlay">
+                <div class="start-card">
+                    <h3>¿Listo para jugar?</h3>
+                    <p>Clasifica correctamente todos los residuos. ¡Tienes 45 segundos!</p>
+                    <button id="btnStart" class="btn-primary">Iniciar partida</button>
+                </div>
+            </div>
+
+            <!-- Área del juego -->
+            <section class="game-area">
+                <!-- Residuos -->
+                <div class="items" id="items">
+                    <img src="img/cuaderno.png" class="draggable" data-bin="amarillo" draggable="false"
+                        alt="Cuaderno" />
+                    <img src="img/botella.png" class="draggable" data-bin="azul" draggable="false"
+                        alt="Botella plástica" />
+                    <img src="img/foco.png" class="draggable" data-bin="rojo" draggable="false" alt="Foco" />
+                    <img src="img/papel.png" class="draggable" data-bin="amarillo" draggable="false"
+                        alt="Hoja de papel" />
+                    <img src="img/cascara1.png" class="draggable" data-bin="verde" draggable="false"
+                        alt="Cáscara de fruta" />
+                    <img src="img/periodico.png" class="draggable" data-bin="amarillo" draggable="false"
+                        alt="Periódico" />
+                    <img src="img/pila.png" class="draggable" data-bin="rojo" draggable="false" alt="Pila" />
+                    <img src="img/bolsa.png" class="draggable" data-bin="azul" draggable="false" alt="Bolsa plástica" />
+                    <img src="img/manzana.png" class="draggable" data-bin="verde" draggable="false"
+                        alt="Manzana mordida" />
+                </div>
+
+                <!-- Basureros -->
+                <div class="bins">
+                    <div class="bin" data-bin="azul">
+                        <img src="img/bin-azul.png" alt="Tacho Azul - Plástico" />
+                        <p>Plástico</p>
+                    </div>
+                    <div class="bin" data-bin="amarillo">
+                        <img src="img/bin-amarillo.png" alt="Tacho Amarillo - Papel" />
+                        <p>Papel/Cartón</p>
+                    </div>
+                    <div class="bin" data-bin="verde">
+                        <img src="img/bin-verde.png" alt="Tacho Verde - Orgánico" />
+                        <p>Orgánico</p>
+                    </div>
+                    <div class="bin" data-bin="rojo">
+                        <img src="img/bin-rojo.png" alt="Tacho Rojo - Peligroso" />
+                        <p>Peligroso</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resultado Final -->
+            <div id="gameOver" class="game-over">
+                <h2 id="gameTitle">¡Juego terminado! 🎉</h2>
+                <p>Tu puntaje final: <span id="finalScore"></span></p>
+                <button onclick="restartGame()" class="btn-primary">Volver a intentar</button>
+            </div>
+
+            <!-- ==================== MÁS JUEGOS (iframes) ==================== -->
+            <section class="extra-games">
+                <h2>🕹️ Más juegos interactivos</h2>
+                <p>Refuerza tus conocimientos con estos juegos adicionales.</p>
+
+                <div class="games-grid">
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/a5549dee8b214323a2094eeedf0059ac?themeId=21&templateId=69"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/4380792f9741495eae1fb58b4d4698de?themeId=3&templateId=10"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/d37c1182d8c04c58be211e7a04545968?themeId=21&templateId=69"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/3160a2d6bf22449ba3f1d0075edc0b36?themeId=23&templateId=49"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/7cb92acf0cf1472d844b016a4e8858a7?themeId=1&templateId=2"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/9690bd54c21c4e75a08363270db37cb8?themeId=44&templateId=73"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/fbfce747f4e3438c9da552e6fbf08214?themeId=1&templateId=5"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="game-card">
+                        <iframe
+                            src="https://wordwall.net/es/embed/99ff01deead0407f83ad536285e7712a?themeId=45&templateId=25"
+                            width="500" height="380" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 🎵 Sonidos -->
+            <audio id="sound-correct" src="sounds/correct.wav" preload="auto"></audio>
+            <audio id="sound-error" src="sounds/error.flac" preload="auto"></audio>
+            <audio id="sound-applause" src="sounds/applause.wav" preload="auto"></audio>
+        </section>
+
+    </main>
+    <!-- FOOTER (igual que en tu plantilla) -->
+    <footer class="footer" data-aos="fade-up">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="img/logo.png" alt="Logo Institución" class="footer-logo">
+                <p class="footer-text">"Cuidemos el medio ambiente, porque es nuestro hogar común".</p>
+            </div>
+            <div class="footer-col">
+                <h4>Proyecto</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="microcapsula.html">Microcápsula</a></li>
+                    <li><a href="mares.html">MARES</a></li>
+                    <li><a href="cuentos.html">Cuentos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contactanos.html">Contáctanos</a></li>
+                    <li><a href="juegos.html">Juego</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-info">Creado en 2025 - Proyecto de las alumnas 4to B <br> Modelo Secundaria</p>
+            <p>&copy; 2025 Proyecto Modelista. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: true
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="js/juego.js"></script>
+    <script src="js/general.js" defer></script>
+</body>
+
+</html>

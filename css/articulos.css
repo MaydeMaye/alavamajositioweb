@@ -1,0 +1,52 @@
+.articulos {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.articulos h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c6e49;
+}
+
+.acordeon {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.acordeon-item {
+  border-bottom: 1px solid #ccc;
+}
+
+.acordeon-titulo {
+  display: block;
+  padding: 1rem;
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.acordeon-titulo:hover {
+  background: #388e3c;
+}
+
+.acordeon-item input {
+  display: none;
+}
+
+.acordeon-contenido {
+  max-height: 0;
+  overflow: hidden;
+  background: #f9f9f9;
+  transition: max-height 0.5s ease, padding 0.3s ease;
+  padding: 0 1rem;
+}
+
+.acordeon-item input:checked ~ .acordeon-contenido {
+  max-height: 1000px; /* grande para que quepa el texto */
+  padding: 1rem;
+}

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Microcápsulas Modelistas</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS general -->
+  <link rel="stylesheet" href="css/general.css">
+  <!-- CSS específico -->
+  <link rel="stylesheet" href="css/microcapsula.css">
+</head>
+
+<body>
+
+  <!-- HEADER (igual que tus otras páginas) -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html"><img src="img/logo.png" alt="Logo" height="60"></a>
+      <h1 class="site-title">TRANSFORMANDO RESIDUOS EN ESPACIOS DE VIDA PARA UN FUTURO SOSTENIBLE</h1>
+    </div>
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="mares.html">MARES</a></li>
+        <li><a href="microcapsula.html" class="active">Microcápsula</a></li>
+        <li class="submenu">
+          <a href="#">ESVI ▾</a>
+          <ul>
+            <li><a href="esvi-intro.html">Introducción</a></li>
+            <li><a href="esvi-galeria.html">Galería</a></li>
+          </ul>
+        </li>
+        <li><a href="cuentos.html">Cuentos</a></li>
+        <li><a href="poemas.html">Poemas</a></li>
+        <li><a href="articulos.html">Artículos</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="intro-micro" data-aos="fade-up">
+      <h2>💡 Microcápsulas Modelistas</h2>
+      <p>
+        Las microcápsulas son pequeñas presentaciones interactivas creadas por los estudiantes modelistas.
+        Cada cápsula está diseñada para transmitir de forma clara, creativa e innovadora ideas sobre el cuidado del
+        medio ambiente.
+        Explora cada una y descubre cómo aportar a un planeta más sostenible 🌍.
+      </p>
+    </section>
+
+    <!-- CAMINITO (CENTRADO) -->
+    <section class="caminito" data-aos="fade-up">
+      <h2>🗺️ Caminito de Microcápsulas</h2>
+      <p>Explora cada estación del camino y descubre ideas creativas para cuidar nuestro planeta 🌍.</p>
+
+      <div class="timeline" aria-label="Caminito de microcápsulas">
+        <!-- cada item usa la misma estructura; se alterna visualmente con CSS -->
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-icon">♻️</div>
+          <div class="timeline-content">
+            <h3>Residuos Sólidos</h3>
+            <p>Conoce qué son y cómo impactan en nuestro entorno.</p>
+            <button class="btn-micro" data-video="videos/residuos.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-icon">🗑️</div>
+          <div class="timeline-content">
+            <h3>Botaderos</h3>
+            <p>Descubre qué son y por qué representan un grave problema ambiental.</p>
+            <button class="btn-micro" data-video="videos/botaderos.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-icon">⚠️</div>
+          <div class="timeline-content">
+            <h3>Causas del manejo inadecuado de R.S</h3>
+            <p>Factores que generan contaminación y riesgos para la salud.</p>
+            <button class="btn-micro" data-video="videos/causas.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-icon">🚫</div>
+          <div class="timeline-content">
+            <h3>Consecuencias de los botaderos</h3>
+            <p>Impactos en el ambiente y en la calidad de vida de las personas.</p>
+            <button class="btn-micro" data-video="videos/consecuencias.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-icon">❌</div>
+          <div class="timeline-content">
+            <h3>Manejo inadecuado de R.S</h3>
+            <p>Provoca daños al ambiente y acelera el cambio climático.</p>
+            <button class="btn-micro" data-video="videos/manejo.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-icon">♻️</div>
+          <div class="timeline-content">
+            <h3>Importancia del reciclaje</h3>
+            <p>Una acción clave para cuidar el planeta y reducir la contaminación.</p>
+            <button class="btn-micro" data-video="videos/reciclaje.mp4">Ver microcápsula</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTÓN DEL QUIZ CENTRADO -->
+    <div class="quiz-section" data-aos="fade-up">
+      <button class="open-quiz" id="openQuiz">♻️ ¡Desafío de Residuos Sólidos!</button>
+    </div>
+
+    <!-- MODAL DEL QUIZ -->
+    <div id="quizModal" class="quiz-modal" aria-hidden="true" role="dialog" aria-label="Cuestionario">
+      <div class="quiz-content" role="document">
+        <button class="close-quiz" id="closeQuiz" aria-label="Cerrar cuestionario">&times;</button>
+        <h2>♻️ ¡Desafío de Residuos Sólidos!</h2>
+        <p>Selecciona la respuesta correcta y diviértete aprendiendo.</p>
+
+        <form id="quizForm">
+          <!-- Pregunta 1 -->
+          <div class="question">
+            <p><strong>1. ¿Qué son los residuos sólidos?</strong></p>
+            <label><input type="radio" name="q1" value="a"> a) Cosas que se pueden reutilizar y son
+              divertidas</label><br>
+            <label><input type="radio" name="q1" value="b"> b) Cosas que se desechan y no se pueden
+              reutilizar</label><br>
+            <label><input type="radio" name="q1" value="c"> c) Cosas que se reciclan y se convierten en algo
+              nuevo</label><br>
+            <label><input type="radio" name="q1" value="d"> d) Cosas que se compostan y se convierten en abono</label>
+          </div>
+
+          <!-- Pregunta 2 -->
+          <div class="question">
+            <p><strong>2. ¿Cuál es el superhéroe de los residuos sólidos?</strong></p>
+            <label><input type="radio" name="q2" value="a"> a) Reciclón</label><br>
+            <label><input type="radio" name="q2" value="b"> b) Compostero</label><br>
+            <label><input type="radio" name="q2" value="c"> c) Reducidor</label><br>
+            <label><input type="radio" name="q2" value="d"> d) Todos los anteriores</label>
+          </div>
+
+          <!-- Pregunta 3 -->
+          <div class="question">
+            <p><strong>3. ¿Qué puedes hacer para reducir la generación de residuos sólidos?</strong></p>
+            <label><input type="radio" name="q3" value="a"> a) Usar bolsas de plástico de un solo uso</label><br>
+            <label><input type="radio" name="q3" value="b"> b) Reutilizar botellas de agua</label><br>
+            <label><input type="radio" name="q3" value="c"> c) Comprar productos con envases biodegradables</label><br>
+            <label><input type="radio" name="q3" value="d"> d) Todas las anteriores excepto a)</label>
+          </div>
+
+          <!-- Pregunta 4 -->
+          <div class="question">
+            <p><strong>4. ¿Qué es el reciclaje?</strong></p>
+            <label><input type="radio" name="q4" value="a"> a) Un juego de palabras</label><br>
+            <label><input type="radio" name="q4" value="b"> b) Un proceso para convertir residuos en nuevos
+              productos</label><br>
+            <label><input type="radio" name="q4" value="c"> c) Un deporte extremo</label><br>
+            <label><input type="radio" name="q4" value="d"> d) Un tipo de música</label>
+          </div>
+
+          <!-- Pregunta 5 -->
+          <div class="question">
+            <p><strong>5. ¿Por qué es importante la educación sobre la gestión de residuos sólidos?</strong></p>
+            <label><input type="radio" name="q5" value="a"> a) Para que los adultos se diviertan</label><br>
+            <label><input type="radio" name="q5" value="b"> b) Para que los niños aprendan a reciclar</label><br>
+            <label><input type="radio" name="q5" value="c"> c) Para proteger el medio ambiente y conservar recursos
+              naturales</label><br>
+            <label><input type="radio" name="q5" value="d"> d) Para ganar un premio</label>
+          </div>
+
+          <!-- Pregunta 6 -->
+          <div class="question">
+            <p><strong>6. ¿Qué puedes hacer para ayudar a reducir la contaminación ambiental?</strong></p>
+            <label><input type="radio" name="q6" value="a"> a) Tirar basura en la calle</label><br>
+            <label><input type="radio" name="q6" value="b"> b) Reciclar papel y cartón</label><br>
+            <label><input type="radio" name="q6" value="c"> c) Usar bolsas de plástico de un solo uso</label><br>
+            <label><input type="radio" name="q6" value="d"> d) Todas las anteriores excepto b)</label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="submitQuiz" class="btn-submit">Enviar respuestas</button>
+          </div>
+        </form>
+
+        <div id="resultado" class="resultado" aria-live="polite"></div>
+
+        <div class="quiz-actions" id="quizActions" style="display:none;">
+          <button id="retryQuiz" class="btn-action">🔄 Volver a intentar</button>
+          <button id="exitQuiz" class="btn-action">❌ Cerrar cuestionario</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL VIDEO -->
+    <div id="videoModal" class="video-modal" aria-hidden="true" role="dialog" aria-label="Reproductor de video">
+      <div class="video-content" role="document">
+        <button class="close-video" id="closeVideo" aria-label="Cerrar video">&times;</button>
+        <!-- usa playsinline para móviles; controls para control -->
+        <video id="videoPlayer" controls preload="metadata" playsinline></video>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" data-aos="fade-up">
+    <!-- usa tu footer existente -->
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="img/logo.png" alt="Logo" class="footer-logo">
+        <p class="footer-text">"Cuidemos el medio ambiente, porque es nuestro hogar común".</p>
+      </div>
+      <div class="footer-col">
+        <h4>Proyecto</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="microcapsula.html" class="active">Microcápsula</a></li>
+          <li><a href="mares.html">MARES</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="cuentos.html">Cuentos</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+          <li><a href="juegos.html">Juego</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <div class="social-links">
+          <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+          <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-info">Creado en 2025 - Proyecto de las alumnas 4to B <br> Modelo Secundaria</p>
+      <p>&copy; 2025 Proyecto Modelista. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script> AOS.init({ duration: 700, once: true }); </script>
+
+  <script src="js/microcapsula.js" defer></script>
+  <script src="js/general.js" defer></script>
+</body>
+
+</html>
