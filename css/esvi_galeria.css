@@ -1,8 +1,11 @@
-/* GALERÍA ESVI */
+/* === GALERÍA ESVI === */
 .galeria-esvi {
   max-width: 1100px;
   margin: 40px auto;
   text-align: center;
+  padding: 0 16px;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .galeria-esvi h2 {
@@ -21,31 +24,38 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 18px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .grid-esvi img {
   width: 100%;
+  height: auto;
   border-radius: 12px;
   cursor: pointer;
   transition: transform 0.4s ease, box-shadow 0.3s ease;
+  object-fit: cover;
+  display: block;
 }
 
 .grid-esvi img:hover {
   transform: scale(1.05);
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
-/* MODAL */
+/* === MODAL === */
 .modal-esvi {
   display: none;
   position: fixed;
   z-index: 9999;
   inset: 0;
-  background: rgba(0,0,0,0.9);
+  background: rgba(0, 0, 0, 0.9);
   justify-content: center;
   align-items: center;
   flex-direction: column;
   transition: opacity 0.3s ease;
+  overflow: hidden;
 }
 
 .modal-esvi.open {
@@ -57,17 +67,19 @@
   max-height: 80vh;
   border-radius: 12px;
   animation: fadeIn 0.4s ease;
+  object-fit: contain;
 }
 
 .close-esvi {
   position: absolute;
   top: 20px;
-  right: 40px;
+  right: 30px;
   color: #fff;
-  font-size: 40px;
+  font-size: 36px;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.3s;
+  transition: color 0.3s;
+  z-index: 10000;
 }
 
 .close-esvi:hover {
@@ -79,9 +91,37 @@
   color: #ddd;
   margin-top: 12px;
   font-size: 16px;
+  padding: 0 16px;
 }
 
 @keyframes fadeIn {
   from { opacity: 0; transform: scale(0.95);}
   to { opacity: 1; transform: scale(1);}
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .galeria-esvi {
+    padding: 0 10px;
+  }
+
+  .galeria-esvi h2 {
+    font-size: 24px;
+  }
+
+  .grid-esvi {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-esvi {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .modal-img-esvi {
+    max-width: 95%;
+    max-height: 75vh;
+  }
 }

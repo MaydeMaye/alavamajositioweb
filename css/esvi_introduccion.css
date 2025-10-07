@@ -5,12 +5,13 @@
   padding: 36px;
   background: linear-gradient(180deg, #f0fff4, #ffffff);
   border-radius: 14px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   text-align: center;
 }
 
 .intro-esvi h2 {
-  color: #006633; /* verde ecológico */
+  color: #006633;
+  /* verde ecológico */
   font-size: 28px;
   margin-bottom: 16px;
 }
@@ -20,4 +21,51 @@
   line-height: 1.7;
   color: #333;
   margin-bottom: 12px;
+}
+
+/* --- SECCIÓN DE NOTICIAS ESVI --- */
+.noticias-esvi {
+  margin-top: 3rem;
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.noticias-esvi h3 {
+  font-size: 1.8rem;
+  color: #2c6e49;
+  margin-bottom: 1.5rem;
+}
+
+.noticias-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.noticia-card {
+  background: #e8f5e9;
+  color: #1b4332;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-decoration: none;
+  width: 300px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.noticia-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.noticia-card p {
+  font-size: 0.95rem;
+  color: #2e7d32;
+}
+
+.noticia-card:hover {
+  background: #c8e6c9;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
 }
